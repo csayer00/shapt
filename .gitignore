@@ -1,3 +1,5 @@
 /packedrel/*
 /.dist/*
 /.dist/shapt/*
+/.apt/*
+/.apt/
