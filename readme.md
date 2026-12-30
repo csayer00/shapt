@@ -16,6 +16,12 @@ Prerelease:
 * 0.9 westie
 * 1.0 breen
 
+## Install
+You will need to import my repo into your Ubuntu or Debian machine. Currently i only have Debian/ubuntu APT support.
+
+Run in terminal:
+`curl -fsSL https://raw.githubusercontent.com/csayer00/shapt/refs/heads/main/install.sh | sudo bash`
+
 ## Running
 Make sure you are in the root folder of the release and run `sudo ./shapt`
 
